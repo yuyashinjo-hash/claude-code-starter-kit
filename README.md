@@ -79,6 +79,20 @@ MIT — use in any project (personal, commercial, client work). Attribution appr
 
 ---
 
+## 🛠 Related Tools
+
+実装ノウハウを公開しています(社員ゼロでAI経営する小規模法人・個人事業主向け):
+
+### 受け取り請求書PDFを Google Drive 標準OCRで全自動管理(GAS実装)
+
+PDFを Drive に置くだけで自動でリネーム・整理・期日リマインドする実装。
+完全コード(Code.gs + index.html Webアプリ) + セットアップ手順 + 運用1年で踏んだ罠と対策。
+**外部API完全不要・運用コスト¥0/月**:
+
+📝 [社員ゼロ社長の月末請求書地獄を10分で終わらせるGAS実装(note記事)](https://note.com/shiro_tools/n/n7816a8ff1860)
+
+---
+
 ## Paid add-ons (optional)
 
 This starter kit is **100% free**. These are **optional paid packages** for teams that want more than a starter:
